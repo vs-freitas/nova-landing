@@ -1,0 +1,247 @@
+/* CÓDIGO CSS COMPLETO PARA main.css (TEMA CONSULTORIA - AZUL INSTITUCIONAL E CINZA) */
+
+/* -------------------- GERAL/TIPOGRAFIA -------------------- */
+body {
+    font-family: 'Inter', serif;
+    background-color: #F9F9F9;
+    color: #444; 
+}
+
+/* -------------------- NAVBAR -------------------- */
+.navbar {
+    background-color: #2C3E50; /* Azul Marinho Escuro/Grafite */
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.navbar-brand {
+    height: auto;
+    width: auto;
+    margin-left: 0;
+    padding: 0;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #F9F9F9;
+}
+
+#menu-principal .nav .nav-link {
+    color: #F9F9F9; 
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+
+#menu-principal .nav .nav-link:hover {
+    color: #3498DB;
+}
+
+#menu-principal .nav .nav-link.active {
+    background-color: #3498DB;
+    color: #2C3E50;
+    border-radius: 5px;
+}
+
+/* -------------------- CAROUSEL -------------------- */
+.carousel-item img {
+    object-fit: cover;
+    height: 90vh;
+    width: 100%;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.carousel-caption h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+
+.carousel-caption p {
+    font-size: 1.5rem;
+}
+
+/* -------------------- SEÇÕES E TÍTULOS -------------------- */
+.section-title,
+#colecao h3,
+#acessorios h2,
+#contato h2 { 
+    color: #3498DB; /* Azul Confiança */
+    font-family: 'Inter', serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* Títulos H5 dentro das abas */
+#financas h5, 
+#rh h5, 
+#tecnologia h5 {
+    color: #2C3E50; 
+    font-family: 'Inter', serif;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+/* CORES DE TEXTO DESTAQUE */
+.color-green {
+    color: #3498DB; 
+}
+
+/* FUNDO DE SEÇÕES */
+#colecao, 
+#sobre-nos {
+    background-color: #F9F9F9; 
+}
+
+.bg-light-gray { /* Fundo da seção de contato */
+    background-color: #ECECEC;
+}
+
+/* -------------------- CORREÇÃO DE IMAGENS DE SERVIÇOS (#colecao) -------------------- */
+#colecao .row .col-md-4 img {
+    width: 100%;
+    height: 220px; 
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 0 auto 15px auto !important; 
+}
+
+#colecao .col-md-4 {
+    padding: 15px; 
+}
+
+/* -------------------- CORREÇÃO DE IMAGENS DE SOLUÇÕES POR ÁREA (#acessorios) - NOVO LAYOUT LIMPO -------------------- */
+.img-solucao {
+    width: 100%;
+    height: 150px; 
+    object-fit: cover;
+    
+    border-radius: 8px; 
+    border: none;
+    padding: 0;
+    
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+
+#acessorios .col-md-4 {
+    padding: 15px; 
+}
+
+/* -------------------- ESTILOS PARA O NOVO LAYOUT DE CONTATO (ESTILO PAINEL) -------------------- */
+.contact-info-panel,
+.contact-form-panel {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+    border: 1px solid #DEDEDE;
+}
+
+.contact-info-panel {
+    background-color: #F5F5F5;
+    display: flex;
+    flex-direction: column;
+}
+
+.panel-subtitle {
+    color: #3498DB;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.contact-item {
+    display: flex; 
+    align-items: flex-start;
+}
+
+.contact-item i {
+    font-size: 1.5rem;
+    margin-top: 5px;
+}
+
+.contact-item strong {
+    color: #2C3E50;
+    font-weight: 600;
+}
+
+/* Ajustes de campos de formulário */
+#contato .form-control,
+#contato .form-select {
+    border-radius: 5px;
+    border: 1px solid #CCCCCC;
+}
+
+/* -------------------- BOTÕES -------------------- */
+.btn-verde-custom {
+    background-color: #3498DB;
+    color: #fff;
+    border: none;
+    font-weight: 500;
+    padding: 10px 20px;
+    transition: background-color 0.3s;
+}
+
+.btn-verde-custom:hover,
+.btn-verde-custom:focus {
+    background-color: #2980B9; 
+    color: #fff;
+}
+
+/* Garante que o botão de envio seja grande e utilize a cor da marca */
+#contato .btn-verde-custom {
+    font-size: 1.2rem;
+    padding: 12px 25px;
+}
+
+/* -------------------- NAV TABS (Soluções por Área) -------------------- */
+.nav-acessorios .nav-link {
+    color: #2C3E50; 
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-acessorios .nav-link:hover {
+    color: #3498DB; 
+    border-bottom: 2px solid #3498DB;
+}
+
+.nav-acessorios .nav-link.active {
+    background-color: #3498DB; 
+    color: #fff;
+    border-color: #3498DB;
+    border-radius: 5px 5px 0 0;
+}
+
+/* -------------------- RODAPÉ -------------------- */
+footer {
+    background-color: #2C3E50 !important; /* Azul Marinho Escuro/Grafite */
+}
+
+/* Estilo para o Aviso Legal no rodapé */
+.legal-notice {
+    font-size: 1.0rem;
+    opacity: 0.8;
+    margin-top: 10px;
+}
+
+/* -------------------- RESPONSIVIDADE -------------------- */
+@media (max-width: 767px) {
+    .carousel-item img {
+        height: 50vh; 
+    }
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+    .carousel-caption h1 {
+        font-size: 2rem;
+    }
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+}
